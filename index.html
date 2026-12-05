@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro's Sweet Haven | Ice Cream in George Town, Exuma</title>
+<meta name="description" content="Ice cream, sorbets, chili cheese dogs, candy and toys in George Town, Exuma. 5 stars on Google. Just off Queen's Highway.">
+<meta property="og:title" content="Pedro's Sweet Haven | Exuma's sweetest stop">
+<meta property="og:description" content="Ice cream, sorbets, chili cheese dogs, candy and toys. Just off Queen's Highway in George Town, Exuma.">
+<meta property="og:image" content="cone.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍦</text></svg>">
+<style>
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Fredoka;src:url(fonts/fredoka-latin-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/jost-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/jost-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+:root{--pink:#ef7f95;--hot:#e5409a;--blue:#26a5d8;--yellow:#f7d23e;--cream:#fff8f1;--ink:#2b1d2a;--soft:#6d5a69}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.brand{font-family:Fredoka,system-ui,sans-serif;line-height:1.1}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.stripe{height:8px;background:repeating-linear-gradient(90deg,var(--pink) 0 40px,var(--blue) 40px 80px,var(--yellow) 80px 120px)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid #f1e3d8}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-size:22px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:8px}
+.brand span.p{color:var(--hot)}.brand span.b{color:var(--blue)}
+nav{display:flex;gap:22px;align-items:center}
+nav a.l{text-decoration:none;font-weight:500;color:var(--soft)}
+nav a.l:hover{color:var(--hot)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:Fredoka,sans-serif;font-weight:600;font-size:17px;text-decoration:none;border-radius:999px;padding:13px 22px;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:#25d366;color:#fff;box-shadow:0 6px 16px rgba(37,211,102,.35)}
+.btn-pink{background:var(--hot);color:#fff;box-shadow:0 6px 16px rgba(229,64,154,.3)}
+.btn-ghost{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px #ecd9cc}
+.btn-sm{padding:9px 16px;font-size:15px}
+@media(max-width:760px){nav a.l{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:42px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.drip{position:absolute;top:0;left:0;right:0;height:120px;background:var(--pink);z-index:-1;border-radius:0 0 60% 40%/0 0 60px 80px;opacity:.16}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:7px 14px;font-weight:500;font-size:15px;box-shadow:0 2px 10px rgba(43,29,42,.08)}
+.stars{color:#f5b300;letter-spacing:1px}
+.hero h1{font-size:clamp(42px,6.4vw,72px);font-weight:700;margin:18px 0 14px}
+.hero h1 em{font-style:normal;color:var(--hot);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:12px;background:var(--yellow);z-index:-1;border-radius:6px;opacity:.8}
+.hero p.lead{font-size:19px;color:var(--soft);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.status{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:#bbb}
+.dot.open{background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.dot.closed{background:#ef4444}
+.hero-art{position:relative}
+.hero-art .main{border-radius:32px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 24px 50px rgba(43,29,42,.18);transform:rotate(1.5deg)}
+.hero-art .main img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.sticker{position:absolute;background:var(--yellow);font-family:Fredoka,sans-serif;font-weight:700;border-radius:50%;width:118px;height:118px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:15px;line-height:1.1;box-shadow:0 10px 24px rgba(43,29,42,.15);transform:rotate(-10deg)}
+.sticker b{font-size:30px;display:block}
+.s1{left:-26px;bottom:34px}
+.sprinkles{position:absolute;inset:-20px;pointer-events:none;z-index:-1}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:34px}.hero{padding-top:28px}.hero-art{max-width:420px;margin:0 auto;width:100%}.s1{left:-6px;bottom:-14px;width:100px;height:100px;font-size:13px}.sticker b{font-size:25px}}
+/* sections */
+section{padding:72px 0}
+.kicker{font-family:Fredoka,sans-serif;font-weight:600;color:var(--hot);text-transform:uppercase;letter-spacing:2px;font-size:14px}
+h2{font-size:clamp(32px,4.4vw,46px);font-weight:700;margin:8px 0 14px}
+.sub{color:var(--soft);max-width:600px}
+.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.card{background:#fff;border-radius:24px;padding:26px 22px;box-shadow:0 6px 20px rgba(43,29,42,.06);position:relative;overflow:hidden}
+.card .ic{width:58px;height:58px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:30px;margin-bottom:16px}
+.card h3{font-size:22px;font-weight:600;margin-bottom:6px}
+.card p{color:var(--soft);font-size:16px}
+.c1 .ic{background:#ffe3ec}.c2 .ic{background:#dff3fb}.c3 .ic{background:#fff3c7}.c4 .ic{background:#efe4ff}
+.fav{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.fav span.t{font-weight:500;color:var(--soft);margin-right:4px}
+.chip{background:#fff;border-radius:999px;padding:8px 15px;font-weight:500;font-size:15px;box-shadow:inset 0 0 0 2px #f3e2d6}
+@media(max-width:900px){.menu{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.menu{grid-template-columns:1fr}}
+/* inside */
+.inside{background:#fff}
+.gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:260px 260px;gap:16px;margin-top:34px}
+.gal figure{border-radius:24px;overflow:hidden;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);border-radius:999px;padding:6px 14px;font-weight:500;font-size:14px}
+.g1{grid-row:1/3}
+@media(max-width:760px){.gal{grid-template-columns:1fr;grid-template-rows:240px 220px 220px}.g1{grid-row:auto}}
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+.rev{background:#fff;border-radius:24px;padding:26px;box-shadow:0 6px 20px rgba(43,29,42,.06);display:flex;flex-direction:column;gap:14px}
+.rev p{font-size:17px}
+.rev .who{margin-top:auto;font-weight:500;color:var(--soft);font-size:15px}
+.gbadge{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#fff;border-radius:16px;padding:12px 18px;box-shadow:0 6px 20px rgba(43,29,42,.06);text-decoration:none}
+.gbadge b{font-family:Fredoka,sans-serif;font-size:26px}
+@media(max-width:860px){.revs{grid-template-columns:1fr}}
+/* visit */
+.visit{background:linear-gradient(180deg,#fff8f1,#ffeef2)}
+.vgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;margin-top:34px;align-items:stretch}
+.box{background:#fff;border-radius:24px;padding:28px;box-shadow:0 6px 20px rgba(43,29,42,.06)}
+.box h3{font-size:24px;font-weight:600;margin-bottom:14px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:9px 0;border-bottom:1px dashed #efdfd3;font-size:17px}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.today td{color:var(--hot);font-weight:600}
+.hours tr.off td:last-child{color:#c2410c}
+.addr{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+.addr a{font-weight:500}
+.map{border-radius:24px;overflow:hidden;min-height:360px;box-shadow:0 6px 20px rgba(43,29,42,.06);position:relative;background:#e9f6fb}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tip{margin-top:18px;background:#fff3c7;border-radius:16px;padding:14px 16px;font-size:16px}
+@media(max-width:860px){.vgrid{grid-template-columns:1fr}}
+/* final cta */
+.final{background:var(--hot);color:#fff;text-align:center;border-radius:32px;padding:54px 24px;position:relative;overflow:hidden}
+.final h2{color:#fff}
+.final p{opacity:.9;max-width:520px;margin:0 auto 26px}
+.final .btn-ghost{box-shadow:none}
+footer{padding:36px 0 110px;text-align:center;color:var(--soft);font-size:15px}
+footer .brand{justify-content:center;margin-bottom:8px}
+.float{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+.float svg{width:32px;height:32px;fill:#fff}
+.wa-ic{width:20px;height:20px;fill:currentColor}
+</style>
+</head>
+<body>
+<div class="stripe"></div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">🍦 <span><span class="p">Pedro's</span> <span class="b">Sweet Haven</span></span></a>
+    <nav>
+      <a class="l" href="#menu">Treats</a>
+      <a class="l" href="#inside">Inside</a>
+      <a class="l" href="#reviews">Reviews</a>
+      <a class="l" href="#visit">Hours & Map</a>
+      <a class="btn btn-wa btn-sm wa" href="#"><svg class="wa-ic" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Chat</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-top:42px">
+  <div class="drip"></div>
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="stars">★★★★★</span> 5.0 from 57 Google reviews</span>
+      <h1>Exuma's <em>sweetest</em> little detour.</h1>
+      <p class="lead">Scoops, sorbets, chili cheese dogs, candy and toys, all in one happy pink building just off Queen's Highway in George Town.</p>
+      <div class="cta">
+        <a class="btn btn-pink" href="#visit">📍 Get directions</a>
+        <a class="btn btn-wa wa" href="#"><svg class="wa-ic" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Message Pedro</a>
+      </div>
+      <div class="status"><span class="dot" id="dot"></span><span id="statusText">Checking today's hours…</span></div>
+    </div>
+    <div class="hero-art">
+      <svg class="sprinkles" viewBox="0 0 400 440" preserveAspectRatio="none">
+        <g stroke-width="9" stroke-linecap="round">
+          <line x1="20" y1="40" x2="40" y2="30" stroke="#e5409a"/><line x1="370" y1="20" x2="385" y2="40" stroke="#26a5d8"/>
+          <line x1="385" y1="230" x2="375" y2="252" stroke="#f7d23e"/><line x1="15" y1="250" x2="28" y2="268" stroke="#26a5d8"/>
+          <line x1="350" y1="420" x2="372" y2="412" stroke="#e5409a"/><line x1="60" y1="12" x2="80" y2="18" stroke="#f7d23e"/>
+        </g>
+      </svg>
+      <div class="main"><img src="cone.jpg" alt="A waffle cone of ice cream inside Pedro's Sweet Haven"></div>
+      <div class="sticker s1"><b>57</b>five-star<br>reviews</div>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="kicker">What's inside</div>
+    <h2>Something sweet for everyone.</h2>
+    <p class="sub">Visitors say the selection is "overwhelming" in the best way. Come hungry, and bring the kids.</p>
+    <div class="menu">
+      <div class="card c1"><div class="ic">🍨</div><h3>Ice cream</h3><p>Tons of flavors, scooped in cups or waffle cones. Ask Pedro for his favorite combo.</p></div>
+      <div class="card c2"><div class="ic">🍧</div><h3>Sorbets</h3><p>Fruity, refreshing and dairy-free, so everyone in the group gets a treat.</p></div>
+      <div class="card c3"><div class="ic">🌭</div><h3>Chili cheese dogs</h3><p>The savory surprise people come back for. Yes, at an ice cream shop.</p></div>
+      <div class="card c4"><div class="ic">🎁</div><h3>Candy & toys</h3><p>Sweets, novelties, gifts for kids and collectibles for anime fans.</p></div>
+    </div>
+    <div class="fav"><span class="t">Guest favorites:</span><span class="chip">🥥 Coconut</span><span class="chip">🍫 Rocky road</span><span class="chip">🥜 Snickers</span><span class="chip">🌭 Chili cheese dog</span></div>
+  </div>
+</section>
+
+<section class="inside" id="inside">
+  <div class="wrap">
+    <div class="kicker">Come say hi</div>
+    <h2>Pink outside, sweet inside.</h2>
+    <p class="sub">The colorful stairs, the neon cone, the shelves full of treasures. It's the most photogenic stop in George Town.</p>
+    <div class="gal">
+      <figure class="g1"><img src="front.jpg" alt="The pink building of Pedro's Sweet Haven with rainbow stairs"><figcaption>Look for the rainbow stairs</figcaption></figure>
+      <figure><img src="inside.jpg" alt="Inside the shop: neon ice cream cone sign and novelty menu"><figcaption>Novelties & neon</figcaption></figure>
+      <figure><img src="toys.jpg" alt="Shelves of toys, candy and anime collectibles"><figcaption>Candy, toys & collectibles</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="kicker">Don't take our word for it</div>
+    <h2>Why people keep coming back.</h2>
+    <div class="revs">
+      <div class="rev"><div class="stars">★★★★★</div><p>"Go ahead and leave Queen's highway (you can do it!) and drive a tiiiiny bit off the main road to head to Pedro's for a sweet treat."</p><div class="who">Jamie T. · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"The ice cream was so tasty and the staff was so nice and hospitable. Totally recommend the coconut flavor, it goes well with rocky road or the snickers."</p><div class="who">Melissa V. · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Pedro is super sweet and welcoming! My group went twice on our trip and had a great time talking to Pedro."</p><div class="who">Sheridan D. · Google review</div></div>
+    </div>
+    <a class="gbadge" href="https://www.google.com/maps/search/?api=1&query=Pedro%27s+Sweet+Haven+George+Town+Exuma" target="_blank" rel="noopener"><b>5.0</b><span><span class="stars">★★★★★</span><br>57 reviews on Google</span></a>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="kicker">Plan your stop</div>
+    <h2>Hours & how to find us.</h2>
+    <div class="vgrid">
+      <div class="box">
+        <h3>Opening hours</h3>
+        <table class="hours" id="hours">
+          <tr data-d="1"><td>Monday</td><td>12:00 – 8:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>12:00 – 8:00 PM</td></tr>
+          <tr data-d="3" class="off"><td>Wednesday</td><td>Closed</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>12:00 – 8:00 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>12:00 – 8:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>12:00 – 8:00 PM</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>3:00 – 8:00 PM</td></tr>
+        </table>
+        <div class="addr">
+          <div>📍 Bahama Sound #18, George Town, Exuma</div>
+          <a href="tel:+12428084713">📞 +1 242-808-4713</a>
+        </div>
+        <div class="tip">💡 <b>Tip:</b> we're a short drive off Queen's Highway. Tap the map for turn-by-turn directions.</div>
+        <div class="cta" style="margin-bottom:0"><a class="btn btn-pink" href="https://www.google.com/maps/dir/?api=1&destination=Pedro%27s+Sweet+Haven+George+Town+Exuma" target="_blank" rel="noopener">📍 Open in Google Maps</a></div>
+      </div>
+      <div class="map"><iframe loading="lazy" title="Map to Pedro's Sweet Haven" src="https://maps.google.com/maps?q=23.5237883,-75.793585&z=15&output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="final">
+      <h2>Your Exuma trip needs a scoop.</h2>
+      <p>Questions about flavors, a big group or a birthday treat? Send Pedro a message.</p>
+      <a class="btn btn-ghost wa" href="#">💬 Message us on WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="brand">🍦 <span><span class="p" style="color:var(--hot)">Pedro's</span> <span style="color:var(--blue)">Sweet Haven</span></span></div>
+  <div>Bahama Sound #18, George Town, Exuma · <span style="white-space:nowrap">+1 242-808-4713</span></div>
+</footer>
+
+<a class="float wa" href="#" aria-label="Message us on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script>
+const WA='12428084713';
+const msg=encodeURIComponent("Hi Pedro! I found your website and I'm planning to stop by 🍦");
+document.querySelectorAll('.wa').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+msg;a.target='_blank';a.rel='noopener'});
+// Open / closed status in Exuma time
+const H={0:[15,20],1:[12,20],2:[12,20],3:null,4:[12,20],5:[12,20],6:[12,20]};
+const fmt=h=>(h>12?h-12:h)+':00 '+(h>=12?'PM':'AM');
+try{
+  const parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/Nassau',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.find(p=>p.type==='weekday').value];
+  const hr=+parts.find(p=>p.type==='hour').value%24, mn=+parts.find(p=>p.type==='minute').value, t=hr+mn/60;
+  const row=document.querySelector('#hours tr[data-d="'+wd+'"]'); if(row) row.classList.add('today');
+  const dot=document.getElementById('dot'), txt=document.getElementById('statusText'), h=H[wd];
+  if(h&&t>=h[0]&&t<h[1]){dot.className='dot open';txt.textContent='Open now · until '+fmt(h[1]);}
+  else{
+    let n=wd,later=h&&t<h[0];
+    if(!later){do{n=(n+1)%7}while(!H[n]);}
+    const day=later?'today':(n===(wd+1)%7?'tomorrow':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][n]);
+    dot.className='dot closed';txt.textContent='Closed now · opens '+day+' at '+fmt(H[n][0]);
+  }
+}catch(e){document.getElementById('statusText').textContent='Open 6 days a week · closed Wednesdays';}
+</script>
+</body>
+</html>
